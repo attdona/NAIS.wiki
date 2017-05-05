@@ -1,3 +1,11 @@
+# Specification Draft
+
+Define a first and minimalistic API and data structures needed.
+
+# Fw Store
+
+Choose the right pieces (mqtt or kafka, redis or mongo ecc ecc)
+
 # Bootloader 
 
 Before starting the design of the bootloader a throughout state of the art implementations are to be conducted.
