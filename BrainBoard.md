@@ -16,3 +16,6 @@ http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.iotsdk
 # Links
 
 http://www.microej.com/products/application-deployment/
+
+http://www.libelium.com/products/waspmote/ota/
+
