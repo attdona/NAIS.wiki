@@ -13,3 +13,6 @@ A starting point could be the nRF5 IOT DFU application:
 
 http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.iotsdk.v0.9.0%2Flib_iot_dfu.html&resultof=%22dfu%22%20
 
+# Links
+
+http://www.microej.com/products/application-deployment/
