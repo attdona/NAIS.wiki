@@ -16,13 +16,16 @@ http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.iotsdk
 # Links
 
 ## Piattaforme
-[Mainflux](http://mainflux.io/)
-[Flogo](http://www.flogo.io/)
+
+* [Mainflux](http://mainflux.io/)
+* [Flogo](http://www.flogo.io/)
 
 ## Markup Language
-[SenML](https://tools.ietf.org/html/draft-ietf-core-senml-04)
+
+* [SenML](https://tools.ietf.org/html/draft-ietf-core-senml-04)
 
 ## OTA
-[MicroEJ](http://www.microej.com/products/application-deployment/)
-[Libelium](http://www.libelium.com/products/waspmote/ota/)
+
+* [MicroEJ](http://www.microej.com/products/application-deployment/)
+* [Libelium](http://www.libelium.com/products/waspmote/ota/)
 
