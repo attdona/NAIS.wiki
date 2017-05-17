@@ -29,3 +29,6 @@ http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.iotsdk
 * [MicroEJ](http://www.microej.com/products/application-deployment/)
 * [Libelium](http://www.libelium.com/products/waspmote/ota/)
 
+## Security
+
+* [Diffie-Hellman key exchange](https://simple.wikipedia.org/wiki/Diffie-Hellman_key_exchange)
