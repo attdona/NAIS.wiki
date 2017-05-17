@@ -31,4 +31,4 @@ http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.iotsdk
 
 ## Security
 
-* [Diffie-Hellman key exchange](https://simple.wikipedia.org/wiki/Diffie-Hellman_key_exchange)
+* [Diffie-Hellman key exchange](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange)
