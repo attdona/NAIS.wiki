@@ -4,7 +4,8 @@ Define a first and minimalistic API and data structures needed.
 
 # Fw Store
 
-Choose the right pieces (mqtt or kafka, redis or mongo ecc ecc)
+The image and data files will be stored into a file system tree.
+MQTT is the transport protocol.
 
 # Bootloader 
 
