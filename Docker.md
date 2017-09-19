@@ -9,7 +9,7 @@ If you are behind a proxy:
 
 Start
 =====
-    > docker run --sysctl net.ipv6.conf.all.disable_ipv6=0 -it nais
+    > docker run --sysctl net.ipv6.conf.all.disable_ipv6=0 --net=host nais
 
 sysctl option is (probably) needed for a bug, see for example:
 
